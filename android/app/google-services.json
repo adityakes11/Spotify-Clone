@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "966787539967",
+    "project_id": "stunes-72cb4",
+    "storage_bucket": "stunes-72cb4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:966787539967:android:a3a152ef2b6c6941837dca",
+        "android_client_info": {
+          "package_name": "com.example.s_tunes"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDjGCR4aEeHQyi5edkF2_wc6H-Uaf2AznU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
